@@ -52,6 +52,24 @@ A curated collection of software and hardware tools commonly used in **Digital F
 | 42 | Magnet AXIOM Examine | Mobile Forensics | Mobile and computer forensic examination |
 | 43 | Volatility | Memory Forensics | RAM dump analysis |
 | 44 | Bulk Extractor | Artifact Extraction | Extract forensic artifacts from disk images |
+| 45 | Google Trends | OSINT / Trend Analysis | Analyze search trends and Keywords | |
+| 46 | Websays | OSINT | Keywords Generator |
+| 47 | Buzzglobe | SOCMINT | TO identify same keyword/Username onto multiple platforms  |
+| 48 | UVRX | SOCMINT | TO identify same keyword/Username onto multiple platforms |
+| 49 | Google Custom Search Engine | SOCMINT | Perform targeted searches across selected websites |
+| 50 | Google Alerts | Alert Generation | Receive notifications for new content matching specified keywords |
+| 51 | Imginn | SOCMINT | View Public Instagram Profiles without login |
+| 52 | Sotwe | OSINT | View and analyze publicly available X (Twitter) content |
+| 53 | Yandex Images | OSINT | Reverse Image Search |
+| 54 | Bing Visual Search | OSINT |Reverse Image Search |
+| 55 | TinEye | OSINT | Reverse Image Search |
+| 56 | Ryno | OSINT | OSINT Search |
+| 57 | Face1 | Facial Recognition | Perform face matching and facial recognition analysis |
+| 58 | Talkwalker | Social Media Monitoring | Sentiment Analysis over Social media Platforms |
+| 59 | Wayback Machine | Web Archive Analysis | View historical versions of websites and deleted content |
+| 60 | EXIF Data Viewer | Metadata Analysis | Extract metadata from images |
+
+
 
 ---
 
