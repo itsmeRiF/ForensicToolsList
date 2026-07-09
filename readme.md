@@ -144,7 +144,23 @@ A curated collection of software and hardware tools commonly used in **Digital F
 - TinEye
 - Tor Browser
 - Hunchly
-
+- Google Trends
+- Google Alerts
+- Websays
+- Buzzglobe
+- Uvrx
+- Google customizable Search engine
+- Yandex reverse image search
+- Tineye
+- Bing
+- Ryno
+- Face1
+- Talkwalker
+- Wayback machine
+- Exif data viewer
+- Sotwe.com
+- Imginn
+  
 ## Documentation & Training
 
 - ActivePresenter
