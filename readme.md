@@ -25,13 +25,13 @@ A curated collection of software and hardware tools commonly used in **Digital F
 | 15 | OSFMount | Disk Mounting | Mount forensic images as read-only drives |
 | 16 | UFADE | Mobile Forensics | iPhone forensic acquisition |
 | 17 | Tor Browser | OSINT / Dark Web | Access Tor network |
-| 18 | Microsoft Excel | Data Analytics | Big data analysis |
-| 19 | Anaconda Distribution | Data Science | Python distribution for data science and machine learning |
-| 20 | Microsoft Power BI Desktop | Data Visualization | Business intelligence and machine learning visualization |
-| 21 | Jupyter Notebook | Data Science | Interactive notebooks for Python analysis |
-| 22 | Google Colab | Cloud Computing | Cloud-based Jupyter notebooks |
+| 18 | Microsoft Excel | Data Analytics | Data analysis and visualization|
+| 19 | Microsoft Power BI Desktop | Big Data Analytics | Business intelligence visualization |
+| 20 | Anaconda Distribution | Data Science / ML | Python distribution for data science and machine learning |
+| 21 | Jupyter Notebook | Data Science / ML | Interactive notebooks for Python analysis |
+| 22 | Google Colab | Data Science / ML / DL | Cloud-based Python notebooks |
 | 23 | ChatGPT | Artificial Intelligence | AI-assisted investigation and report generation |
-| 24 | Claude | Artificial Intelligence | AI-assisted analysis and documentation |
+| 24 | Claude | Artificial Intelligence | AI-assisted analysis, automation, code generation and documentation |
 | 25 | ActivePresenter | Documentation | Screen recording and training material creation |
 | 26 | Hunchly | Web Investigation | Capture and document web evidence |
 | 27 | Electrum | Cryptocurrency | Bitcoin wallet |
@@ -46,7 +46,7 @@ A curated collection of software and hardware tools commonly used in **Digital F
 | 36 | scrcpy | Mobile Forensics | Mirror Android screen to computer |
 | 37 | Avilla Forensics | Mobile Forensics | Android forensic acquisition |
 | 38 | LonelyScreen | Mobile Forensics | Mirror iPhone screen to computer |
-| 39 | Magnet Acquire | Memory Acquisition | Collect RAM and acquire forensic evidence |
+| 39 | Magnet Acquire | Mobile Forensics | Collect Data from the Mobile phone and Hard Disk |
 | 40 | Cellebrite UFED | Mobile Forensics | Mobile device acquisition |
 | 41 | Cellebrite Physical Analyzer | Mobile Forensics | Mobile dump analysis |
 | 42 | Magnet AXIOM Examine | Mobile Forensics | Mobile and computer forensic examination |
