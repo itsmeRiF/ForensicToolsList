@@ -1,10 +1,10 @@
-# Digital Forensics Tools
+# Digital Forensics/Investigation Tools
 
-A curated collection of software and hardware tools commonly used in **Digital Forensics & Incident Response (DFIR)**, **Mobile Forensics**, **Memory Forensics**, **OSINT**, **Cryptocurrency Investigations**, and **Data Analytics**.
+A curated collection of software, hardware and web-based tools commonly used in **Digital Forensics & Incident Response (DFIR)**, **Mobile Forensics**, **Memory Forensics**, **OSINT**, **Cryptocurrency Investigations**, and **Data Analytics**.
 
 ---
 
-## Digital Forensics Tools List
+## Digital Forensics/Investigation Tools List
 
 | S.No | Tool | Category | Purpose |
 |:---:|------|----------|---------|
@@ -151,7 +151,6 @@ A curated collection of software and hardware tools commonly used in **Digital F
 - Uvrx
 - Google customizable Search engine
 - Yandex reverse image search
-- Tineye
 - Bing
 - Ryno
 - Face1
